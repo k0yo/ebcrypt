@@ -146,7 +146,12 @@ function onChange() {
         });
 
         // Always deduplicate
-        displayList = [...new Set(displayList)];
+        listLength = displayList.length;
+        console.log(displayList.slice(listLength / 2));
+        console.log(displayList.slice(0, listLength / 2));
+        if (displayList.slice(listLength / 2).join("; ") === displayList.slice(0, listLength / 2).join("; ")) {
+            displayList = displayList.slice(0, listLength / 2);
+        }
 
         const display = displayList.join("; ");
         console.log(display);
