@@ -44,6 +44,7 @@ feature incomplete
 
 document.getElementById("copy").addEventListener("click", function() {
   const copyText = document.getElementById("answers").innerText;
+
   console.log("Copying text");
   navigator.clipboard.writeText(copyText).then(() => {
     console.log("Answers copied to clipboard");
